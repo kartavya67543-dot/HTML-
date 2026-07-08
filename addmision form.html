@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Admission Form</title>
+    </head>
+    <body>
+        <h1>Admission Form</h1>
+        <form>
+            <label for="name">Name:</label>
+            <input type="text" id="name" name="name" required>
+            <br><br>
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" required>
+            <br><br>
+            <label for="phone">Phone:</label>
+            <input type="tel" id="phone" name="phone" required>
+            <br><br>
+            <label>date of birth:</label>
+            <input type="date">
+            <br><br>
+            <label for="gender">Gender:</label>
+            <br><br>
+            <input type="radio" name="gender"> Male
+            <input type="radio" name="gender"> Female
+            <input type="radio" name="gender"> Other
+            <br><br>
+            <label>Course:</label>
+            <select>
+                <option>B.tech (CSE)</option>
+                <option>B.tech (AI & ML)</option>
+                <option>BCA</option>
+            </select>
+            <br>
+            <label>Address:</label><br>
+            <textarea rows="4" cols="50"></textarea>
+            <br><br>
+            <label>hobbies:</label><br><br>
+            <input type="checkbox" name="hobbies"> Reading
+            <input type="checkbox" name="hobbies"> Travelling
+            <input type="checkbox" name="hobbies"> Sports
+            <br><br>
+            <label>Upload your photo:</label>
+            <input type="file" name="photo">
+            <br><br>
+            <input type="submit" value="Submit">
+            <input type="reset" value="Reset">
+        </form>
+    </body>
+</html>
